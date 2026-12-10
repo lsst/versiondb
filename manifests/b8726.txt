@@ -1,0 +1,128 @@
+# product                 SHA1                                      Version                       
+BUILD=b8726
+afwdata                   0a4e5ce89888d14858fa3598d6b6967169b70d87  g0a4e5ce898                              
+ap_verify_testdata        55e66723f9f09b918c67f568e3ac18eca0b462f6  g55e66723f9                              
+dustmaps_cachedata        959249cb5ebb21168035360e43c4ba2212f36b17  g959249cb5e                              
+fgcm                      639f88885f289f0afea576b297412661e45bf371  g639f88885f                              
+kht                       af53c9a03438aac7f343f6e182f859d2c8c4f9c2  gaf53c9a034                              
+obs_decam_data            f7d3127cd7939a11dbd02129d2bcffccba4c81e6  gf7d3127cd7                              
+obs_subaru_data           7ff78db35487d4e684a72e349abc7204559ea87b  g7ff78db354                              
+sconsUtils                5d571352bb913114dcb625f7ece0cdfd464f2442  g5d571352bb                              
+testdata_cfht             fc909493914c3bdf2eb4eac6cef672d82640ae3f  gfc90949391                              
+testdata_deblender        8a244b65448f9248c91d66b0894bc3fd056feb91  g8a244b6544                              
+testdata_decam            fde10c3a1cfb39bba0e5005e956c4b2059c91370  gfde10c3a1c                              
+testdata_images           76b2c2492ad8021e2a532257d5f6c28fdddb9124  g76b2c2492a                              
+testdata_jointcal         b6f1a889d264ee74f342df039982608dfd7b202a  gb6f1a889d2                              
+testdata_subaru           03c3ee655a9f3a162a19b12d7ad201b6af0c1e33  g03c3ee655a                              
+base                      79305b3cfa4dd4522869674b0c461d9c446e6799  g79305b3cfa+663e2227e0                   sconsUtils
+gauss2d                   bf99507273379e46e90891b3ebc36ebad50ac746  gbf99507273+663e2227e0                   sconsUtils
+jointcal_cholmod          5b815a837eb1fe17aa9597e66017b25d3136e3b6  g5b815a837e+663e2227e0                   sconsUtils
+modelfit_parameters       35bb328faa137fdecac9ba21664eec8cdfa06eeb  g35bb328faa+663e2227e0                   sconsUtils
+obs_lsst_data             d0b18e42f33bef1c86dd2c74dc64ac9b05745e69  gd0b18e42f3+663e2227e0                   sconsUtils
+psfex                     7d321510f9f7dce5056d414165af3f21183770bc  g7d321510f9+663e2227e0                   sconsUtils
+scarlet_lite              532280e23ea786eb5ba2293702c38e382e20a467  g532280e23e+663e2227e0                   sconsUtils
+sdm_schemas               dd3445b72711f06a5eeef4833bdeb4f0178bf6f4  gdd3445b727+663e2227e0                   sconsUtils
+sphgeom                   4c5c4e8a78b819afd7a7eaa781ebb86f312fa9a2  g4c5c4e8a78+663e2227e0                   sconsUtils
+sphinxutils               f7b00018f02245c803c92803536359436f73fd09  gf7b00018f0+663e2227e0                   sconsUtils
+verify_metrics            1fc2a6c4ebeed47c0b2dc3caa19909f582fed22e  g1fc2a6c4eb+663e2227e0                   sconsUtils
+descwl                    811db82e6ee68884b0c7e6b10184a86bba1d284f  g811db82e6e+4879970f3d                   base
+gauss2d_fit               199a45376cad324f0d90b5a63e191ce49befeefb  g199a45376c+58d2149460                   gauss2d,modelfit_parameters,sconsUtils
+pex_exceptions            4126bb6a30da102e861ea548081d3101f8545d48  g4126bb6a30+4879970f3d                   base
+utils                     fb2f01654896791e2312d266f9b40dfc697df213  gfb2f016548+b712490ecc                   sconsUtils,sphinxutils
+cpputils                  eca93968f667b2f01850ee3c999ebdc6cb629c77  geca93968f6+731e826761                   base,pex_exceptions
+log                       3d1adc7562a6ecf1dac7a40a33333db03c4fa5a3  g3d1adc7562+940ec9190d                   sconsUtils,utils
+resources                 78ea42c5cb0ddbc4972276b9bb4713f87f9d9b5a  g78ea42c5cb+940ec9190d                   sconsUtils,utils
+rubinoxide                8d063e1f77bf248cd1cf2329add7728e76f4bd00  g8d063e1f77+940ec9190d                   utils
+alert_packet              c33169cadc383459bc9c52aa45247f93a48208be  gc33169cadc+4c014d118f                   resources,sdm_schemas
+astshim                   6483cd21ebbef814d44e3e9fa8c543e49ce4ed1f  g6483cd21eb+d2ee87a206                   sconsUtils,cpputils
+daf_base                  bf6257aa9da4e8b6c904d9fd35ef6beaa23aee0b  gbf6257aa9d+701b6e8f41                   utils,cpputils,pex_exceptions,base
+daf_butler                334d04e6b376152af292de3d2e3d3790c45af147  g334d04e6b3+29d1123b1e                   sphgeom,sconsUtils,utils,resources
+felis                     cf0eb24409c48dc91ae4cd804a09aa66dc636fce  gcf0eb24409+81091768ea                   sconsUtils,utils,resources
+geom                      19811a767916cb2e91fb1843f4c8599e682d82ce  g19811a7679+9facf8dd27                   sconsUtils,sphgeom,pex_exceptions,utils,cpputils
+astro_metadata_translator 7a1f236247136a92f6d776627d415d29aede1374  g7a1f236247+d7de0c1d56                   sconsUtils,resources,daf_base
+daf_butler_admin          d12a695a5d0e1396efb07807fa643ab76dc2eddf  gd12a695a5d+c9ee825274                   daf_butler,sconsUtils
+daf_butler_migrate        73e587e31aeb1f37395f6b6f8fc5d1c0565c95b4  g73e587e31a+c9ee825274                   daf_butler,resources,sconsUtils
+dax_obscore               733ba69544f891e18acf615851297b6204c13661  g733ba69544+3e5553f91f                   daf_butler,sphgeom,utils,felis
+gbdes                     0019e3c4661d6bd946f064d8dacaca936b379384  g0019e3c466+309d8d9165                   astshim
+pex_config                e80df9fc4032bbca6a2fa68d0d9a3136852666e7  ge80df9fc40+d7de0c1d56                   daf_base,sconsUtils,resources
+rucio_register            e2259babea358789778336b7be2891439da9f98f  ge2259babea+c9ee825274                   utils,daf_butler
+sdm_tools                 6aca3ae26a164a4138296b9de02aac37f7afe0d0  g6aca3ae26a+92d1a8088a                   sconsUtils,utils,felis
+afw                       3a5ebb7d8affe828e5834fe651e4693c5e2088d9  g3a5ebb7d8a+53fe61fefd                   daf_base,pex_config,geom,log,sphgeom,utils,astshim,base,cpputils,afwdata
+dax_apdb                  73f31ff7f1b589b2c74570569ebe5394399f579e  g73f31ff7f1+4ee835df48                   felis,pex_config,resources,sconsUtils,sdm_schemas,sphgeom,utils
+multiprofit               539c999ebfaf5cda6882924ae4b6d89ca6e33b02  g539c999ebf+99aa292809                   sconsUtils,gauss2d_fit,pex_config
+pipe_base                 b8c7a5eb5925dc6c8954fda0e77eb7ebea3efc4c  gb8c7a5eb59+bb53d26ced                   daf_butler,pex_config,utils,resources
+cbp                       cf125adf43db87630b2b8c82117f8604b65abf27  gcf125adf43+755bd03878                   geom,sphgeom,afw
+coadd_utils               79ae6c206e6d966cbe244b716d014403d152ab3c  g79ae6c206e+755bd03878                   afw,sconsUtils,utils,cpputils,afwdata,pex_config
+ctrl_mpexec               71543f54112538d09abd322beed1986c61a6a7ab  g71543f5411+8097a97459                   daf_butler,pex_config,pipe_base,utils
+display_astrowidgets      e410e46f2952210f483f261cc3f0745053b85f8e  ge410e46f29+755bd03878                   base,afw
+display_ds9               5f83f2ebcc217225e93b18a4e2b62670e6f0024b  g5f83f2ebcc+755bd03878                   afw
+display_firefly           0c7fb09f530edb670f2a7ac7f55c605c639da741  g0c7fb09f53+755bd03878                   afw,geom
+display_matplotlib        b8536936aaa87f1aabf814f5c2b7b9bba51c3822  gb8536936aa+755bd03878                   afw
+meas_photoz_base          2e2d0a2a0b092753776d84a0f912ba99e4686fcb  g2e2d0a2a0b+8097a97459                   base,daf_butler,pex_config,pipe_base,resources
+obs_base                  8be852c110beed845a3deb79d197eb2da8550428  g8be852c110+142e7bbd0c                   utils,daf_butler,pipe_base,resources,astro_metadata_translator,pex_config,daf_base,afw,geom,pex_exceptions,log
+shapelet                  4cfcbdd3f8d65ff6ad8d7d02ed50cf0f3e2e7c3d  g4cfcbdd3f8+755bd03878                   afw,sconsUtils,geom
+skymap                    29c66ce35811b4a2add92e111b126ca7bf02794a  g29c66ce358+c9785fc4f5                   sphgeom,geom,afw,daf_butler
+verify                    1fa3e244bd69228f8986fdd9e4c3c9c4692409ae  g1fa3e244bd+8e7a2e8d25                   sconsUtils,utils,pex_config,daf_butler,pipe_base,dax_apdb,afw,resources,verify_metrics
+ctrl_bps                  b3c51b30fee1777c2b96961bd3180d8210317d98  gb3c51b30fe+44759031b0                   sconsUtils,utils,daf_butler,pipe_base,resources,ctrl_mpexec
+meas_base                 76965917b29342c2d96691f2c6f0ce091ee182f7  g76965917b2+359e2605db                   utils,geom,afw,skymap,daf_base,sphgeom,pex_config,pipe_base,sconsUtils,cpputils
+ctrl_bps_htcondor         819b76c08e87fc6a8856d7cd310174d847a87c48  g819b76c08e+e9803f14bd                   sconsUtils,ctrl_bps,utils
+ctrl_bps_panda            d8faad8c2395f6eab65a9847366b997098b3cd14  gd8faad8c23+e9803f14bd                   sconsUtils,ctrl_bps,daf_butler,resources,utils
+ctrl_bps_parsl            597a8766ab967389226f6a94b3e9f4185874eda0  g597a8766ab+e9803f14bd                   ctrl_bps,utils
+meas_algorithms           ab846f10918bc8f00e0591d53d21fbaa916ca2a6  gab846f1091+e5efb35252                   astshim,daf_base,geom,afw,log,meas_base,pex_config,pex_exceptions,pipe_base,sconsUtils,utils,cpputils,kht,obs_base
+meas_extensions_simpleShape 92d19ae25afacd9b84b89e6f89dff170d0832119  g92d19ae25a+4598c081e7                   sconsUtils,base,afw,meas_base,utils,pex_config,pex_exceptions,geom
+meas_extensions_trailedSources e2e6dd24bcf2f959c4734666ac9b4295d3a3cbbc  ge2e6dd24bc+4598c081e7                   base,afw,geom,pex_config,utils,cpputils,meas_base
+cell_coadds               49787b468e4da32b47f479123f83617eb0404b5d  g49787b468e+d5d1daf96d                   base,meas_algorithms,skymap
+ctrl_execute              a4a694891f904d6e1e65aaa6d3441a31cd69a8f5  ga4a694891f+f29bed1731                   pex_config,utils,ctrl_bps_htcondor,resources
+descwl_coadd              f6aed76b7b2f5f482260662677b00d8e0fe40cf8  gf6aed76b7b+d5d1daf96d                   afw,base,daf_butler,geom,meas_algorithms
+ip_isr                    c660b59fd5d079f7c6057d47a2094e088f5febd6  gc660b59fd5+d5d1daf96d                   meas_algorithms,pipe_base,sconsUtils,afw,geom,utils,pex_exceptions
+lsst_bps_plugins          7de033f5be636d27090da2ca3ac644c9ea74b1ad  g7de033f5be+e97f2fee93                   ctrl_bps_htcondor,ctrl_bps_panda,ctrl_bps_parsl
+meas_astrom               0e76e35be52c8ec176152afa451cd337c98e9e3c  g0e76e35be5+d5d1daf96d                   geom,sphgeom,afw,log,meas_algorithms,pex_config,pipe_base,utils,obs_base
+meas_deblender            d9d9e4b5754e7051a29997f4bb289324f7a065f1  gd9d9e4b575+01c08c8635                   afw,log,meas_algorithms,sconsUtils,utils,testdata_deblender
+meas_extensions_photometryKron 516d90ca11938c7b44ed1c310522e7f109d77eb4  g516d90ca11+d5d1daf96d                   afw,daf_base,meas_base,utils,meas_algorithms
+meas_extensions_piff      2e90d1231b5f647bb6bb65c83b9480cb69160b71  g2e90d1231b+d5d1daf96d                   afw,base,geom,log,meas_algorithms,pex_config,utils
+meas_extensions_psfex     33ac35c1f1dbc208a2142742f12c1cae69c8c41b  g33ac35c1f1+cedd5eff1a                   afw,daf_base,meas_algorithms,meas_base,pipe_base,psfex,sconsUtils,utils,geom,afwdata
+meas_extensions_shapeHSM  607d1386301ee3a1da5fc2cbe9eb9c7d7e93fd03  g607d138630+d5d1daf96d                   meas_base,meas_algorithms,geom,afw,daf_base,pex_exceptions,sconsUtils,utils
+meas_modelfit             c4a38691e3dd2f03035e14dcc5e5f37b98094c42  gc4a38691e3+20eab90ea0                   afw,meas_algorithms,meas_base,log,sconsUtils,shapelet,geom,cpputils
+ctrl_platform_s3df        5bf5d835217c5c11f731d677efba166824ab7539  g5bf5d83521+6d9bc9aefc                   sconsUtils,ctrl_execute
+descwl_shear_sims         b1c43e6ccb4bbed1f8e5463e10b1c5d27237552b  gb1c43e6ccb+f2f02e55a1                   afw,base,daf_base,geom,meas_algorithms,descwl,descwl_coadd
+images                    3ddaaf29c5b8174ceec9cb316378fd2cb946870c  g3ddaaf29c5+e73f0ae5e5                   resources,astro_metadata_translator,testdata_images,afw,daf_butler,obs_base,meas_algorithms,meas_extensions_piff,meas_extensions_psfex,cell_coadds
+ip_diffim                 40c9b15c53930ba9f031df89b0d893ec77f096ce  g40c9b15c53+578730622c                   afw,daf_base,log,meas_astrom,meas_algorithms,meas_extensions_trailedSources,meas_extensions_shapeHSM,meas_base,meas_deblender,pex_config,pipe_base,utils,verify,geom,afwdata
+lsst_middleware           8c44dcc937c85f40e00c04235132134fdf163ee9  g8c44dcc937+0e9d5a5260                   sconsUtils,daf_butler,pipe_base,ctrl_mpexec,ctrl_bps,obs_base,lsst_bps_plugins,dax_obscore,daf_butler_migrate,daf_butler_admin
+meas_extensions_convolved 7da95dfc271c7ba74c3d01e2d64f8204f391d25d  g7da95dfc27+b381ba7232                   meas_algorithms,meas_extensions_photometryKron,afw,geom,meas_base,utils,daf_base
+lsst_extras               3a0f484367f36637ae4edf5d7b798e41b61473be  g3a0f484367+a7ecf20864                   lsst_middleware
+meas_extensions_gaap      5c7ea12361c38bede0815fbf655d9e84a9abe553  g5c7ea12361+0500a0ec4e                   afw,daf_base,geom,ip_diffim,meas_algorithms,meas_base,pex_config,pex_exceptions,utils
+meas_extensions_scarlet   e2fa341cf75aead52359e8030a616e18885cb706  ge2fa341cf7+a4f6259f52                   base,afw,meas_algorithms,log,scarlet_lite,log,pex_config,pex_exceptions,pipe_base,images,testdata_deblender
+meas_transiNet            5d79d3819c0eb4ccf5907c0932fdbe5e200ec67e  g5d79d3819c+154f35b9f3                   base,images,pex_config,pipe_base,meas_base
+metadetect                7c9fc0c7bc41fb83c7e87c0df2512e0502eab27f  g7c9fc0c7bc+50d029da50                   meas_base,meas_deblender,pex_exceptions,descwl_shear_sims
+pipe_tasks                48a95bb2ad6729f8d66cf4d87bc4ebfae8ea4f34  g48a95bb2ad+035d4ece32                   afw,coadd_utils,daf_base,daf_butler,dustmaps_cachedata,geom,images,ip_diffim,ip_isr,meas_algorithms,meas_astrom,meas_base,meas_deblender,meas_extensions_convolved,meas_extensions_gaap,meas_extensions_photometryKron,meas_extensions_piff,meas_extensions_psfex,meas_extensions_scarlet,meas_extensions_shapeHSM,meas_extensions_trailedSources,meas_modelfit,obs_base,pex_config,pipe_base,skymap,sphgeom,utils,verify,rubinoxide,cell_coadds
+ap_association            b5059d6e7f5cff8de539aa3e4756d06cdb3f6d66  gb5059d6e7f+2e89200205                   afw,alert_packet,dax_apdb,meas_algorithms,meas_base,pex_config,pipe_base,pipe_tasks,verify
+drp_tasks                 b35e1ee32d7dfb727040be702205e7534e2a260e  gb35e1ee32d+30004930d5                   base,gbdes,afw,cell_coadds,daf_base,daf_butler,felis,sphgeom,pex_config,geom,pipe_base,utils,meas_algorithms,meas_extensions_photometryKron,meas_extensions_shapeHSM,metadetect,pipe_tasks
+faro                      fb624419d0d111c41870e859829fc0c987b6d33c  gfb624419d0+ef5641a1a3                   afw,base,ctrl_mpexec,daf_butler,dustmaps_cachedata,geom,pex_config,pipe_base,pipe_tasks,sconsUtils,utils,verify,resources,verify_metrics
+obs_cfht                  5fdaeaa253127b70b9a7ef1aab05278a92f88eac  g5fdaeaa253+fea9634f11                   obs_base,meas_algorithms,meas_astrom,pipe_tasks,astro_metadata_translator,geom,meas_extensions_photometryKron,meas_extensions_shapeHSM,resources,testdata_cfht
+obs_decam                 9ed1673de20269f34b49df6736785ac7dcfab079  g9ed1673de2+51eb4260d6                   utils,obs_base,afw,meas_algorithms,pipe_tasks,pipe_base,pex_exceptions,pex_config,ip_isr,astro_metadata_translator,obs_decam_data,geom,daf_butler,testdata_decam
+obs_lsst                  879ac78993480d5d66e8817fb087134fcc226ed3  g879ac78993+c7c93b9dbb                   afw,daf_base,obs_base,pex_config,utils,ip_isr,pipe_tasks,astro_metadata_translator,obs_lsst_data,daf_butler,meas_extensions_gaap,meas_extensions_psfex,meas_algorithms
+obs_subaru                83e30ebd064eea19021a952621b71b04348df193  g83e30ebd06+0dff6e9867                   obs_base,pipe_tasks,meas_astrom,sconsUtils,astshim,astro_metadata_translator,obs_subaru_data,geom,resources,daf_butler,meas_modelfit,meas_extensions_psfex,meas_extensions_shapeHSM,meas_extensions_gaap,testdata_subaru
+atmospec                  b6e20a8612bc03cce46fe5b4d3a6c72b36c77049  gb6e20a8612+5dd050d0da                   meas_algorithms,meas_astrom,pipe_tasks,pipe_base,geom,ip_isr,pex_config,meas_algorithms,meas_astrom,obs_lsst,daf_base,utils,afw,daf_butler
+fgcmcal                   f16275198c69ef71dec6b374cad98b116610c441  gf16275198c+6bfa9f0468                   sconsUtils,afw,daf_butler,obs_base,pipe_base,pex_config,pipe_tasks,fgcm,testdata_jointcal,obs_subaru,obs_lsst
+jointcal                  5b522d9584b8c3a9f4b5789de2b1486ffa47c12f  g5b522d9584+04c420eec0                   sconsUtils,afw,obs_base,pex_exceptions,pex_config,meas_algorithms,pipe_tasks,jointcal_cholmod,verify,verify_metrics,cpputils,pipe_base,daf_butler,ctrl_mpexec,obs_subaru,obs_cfht,testdata_jointcal,obs_decam,obs_cfht
+obs_fiberspectrograph     3350e6da7eac5d9cd984dffeefd33c22c916b6a4  g3350e6da7e+5dd050d0da                   obs_base,obs_lsst,astro_metadata_translator,daf_butler,ip_isr,afw,resources
+obs_rubinGenericCamera    b62068aff5fb6357d3baefd968337ef228f65926  gb62068aff5+5dd050d0da                   obs_base,obs_lsst,astro_metadata_translator,resources,daf_butler
+testdata_image_cutouts    850e1822672bca0f17d6eea739b528bc8370590f  g850e182267+5dd050d0da                   obs_lsst
+cp_pipe                   50d743aa18f4d65b7aa4ab89840fab8a9e96eb33  g50d743aa18+bbf2401dd0                   pex_config,pipe_base,log,ip_isr,afw,meas_algorithms,pipe_tasks,obs_subaru,obs_decam,obs_lsst,fgcmcal
+dax_images_cutout         d0a1f2244e6e6e7490af56d9862555dfc2ac75cb  gd0a1f2244e+022b544f38                   daf_butler,sphgeom,geom,afw,skymap,testdata_image_cutouts
+lsst_obs                  69c513472485302ea5fccfd3dfc4071588b8d547  g69c5134724+20cd227a7e                   obs_cfht,obs_decam,obs_lsst,obs_subaru,obs_rubinGenericCamera,obs_fiberspectrograph,testdata_cfht,testdata_subaru,testdata_decam
+summit_utils              665757e70b160afbb3cfcf0f1ae3575447e7ec28  g665757e70b+1ecf7719db                   afw,atmospec,base,daf_butler,geom,ip_isr,meas_algorithms,pipe_tasks,utils,pex_config,obs_base,obs_lsst,resources,daf_base,pipe_base,astro_metadata_translator
+analysis_tools            25ad58f862ba10aabc18bba44cc117311017857f  g25ad58f862+1f7d3143e4                   afw,base,cp_pipe,daf_butler,drp_tasks,geom,meas_algorithms,pex_config,pipe_base,skymap
+summit_extras             485b1426f4946331caef477499de47ce45edcc4f  g485b1426f4+8ba8a0dbaf                   afw,atmospec,base,daf_butler,geom,ip_isr,meas_algorithms,pipe_tasks,utils,pex_exceptions,summit_utils,display_matplotlib
+analysis_ap               265f751dbae492d3a9888e4630dcefed779b22ef  g265f751dba+baa81de476                   afw,base,daf_butler,dax_apdb,images,meas_base,pex_config,pex_exceptions,pipe_base,utils,analysis_tools,ap_association,pipe_tasks,sdm_schemas,obs_lsst
+cp_verify                 565c5a7328bdc47e393dbf630d5f25f843a3b0b7  g565c5a7328+730df21869                   sconsUtils,afw,cp_pipe,ip_isr,meas_algorithms,pex_config,pex_exceptions,pipe_tasks,utils,pipe_base,analysis_tools,resources,obs_lsst,obs_decam,obs_subaru
+meas_extensions_multiprofit 3be49acafb08852f5027eab7fe5965347b6efb23  g3be49acafb+ab386c2345                   afw,analysis_tools,daf_butler,gauss2d,gauss2d_fit,geom,multiprofit,pex_config,pipe_base,pipe_tasks,skymap,utils
+source_injection          190a8900560b413048e15efcf919f6c2ec1256f9  g190a890056+730df21869                   afw,analysis_tools,base,daf_butler,geom,obs_subaru,pex_config,pex_exceptions,pipe_base
+ap_pipe                   7824a52fe3eab8300e50fedc98066af75da2f89a  g7824a52fe3+ef7bab39d3                   utils,pex_config,pipe_base,pipe_tasks,ap_association,analysis_tools,source_injection,meas_transiNet,obs_decam,obs_subaru,obs_lsst
+drp_pipe                  633139a7717b906d95e93e9ddaa2759ff80453fb  g633139a771+ceaa7d61f2                   obs_lsst,obs_decam,obs_subaru,ip_isr,ip_diffim,pipe_tasks,meas_base,jointcal,fgcmcal,meas_transiNet,cp_verify,meas_photoz_base,faro,analysis_tools,drp_tasks,ap_association,source_injection,meas_extensions_multiprofit,ctrl_bps
+ap_verify                 d1d7a554cbc28f6f1db469c684f48de253d4c834  gd1d7a554cb+2a0f42c4c9                   utils,verify,ap_pipe,ctrl_mpexec,ap_verify_testdata,obs_lsst,ip_diffim,ap_association
+lsst_apps                 9d42acc5188d105eb8cdd159b2e3e16e341acd59  g9d42acc518+d3a969b0cf                   meas_deblender,meas_modelfit,pipe_tasks,ap_pipe,meas_extensions_simpleShape,display_ds9,meas_extensions_psfex,meas_extensions_piff,source_injection
+pipelines_check           ca0b564f3ea558736c9850ee7efb3d784274d895  gca0b564f3e+3ef956c500                   pipe_tasks,daf_butler,obs_subaru,ctrl_mpexec,meas_extensions_convolved,meas_extensions_photometryKron,ip_isr,drp_pipe
+lsst_distrib              e7f3540e2b82afc1a404efd3c9ed93fd2f1330a9  ge7f3540e2b+36772ecaf2                   lsst_apps,ctrl_execute,ctrl_platform_s3df,ctrl_mpexec,ctrl_bps,lsst_bps_plugins,meas_extensions_convolved,meas_extensions_shapeHSM,meas_extensions_photometryKron,meas_extensions_scarlet,meas_extensions_trailedSources,meas_extensions_gaap,rucio_register,meas_extensions_multiprofit,lsst_obs,cbp,jointcal,verify,ap_verify,display_firefly,display_matplotlib,cp_pipe,sdm_tools,sdm_schemas,fgcmcal,faro,cp_verify,atmospec,drp_pipe,display_astrowidgets,analysis_ap,dax_images_cutout,rubinoxide
+lsst_sitcom               4c2f1f2b8df1e8e60646a4067b7be026221de89f  g4c2f1f2b8d+0e2ec5b118                   lsst_distrib,summit_utils,summit_extras
+lsst_ci                   ed1ef10abb08d491ddbfd259827b8839ca7a48a5  ged1ef10abb+7f26c115e6                   lsst_apps,lsst_distrib,lsst_sitcom,lsst_obs,pipelines_check,testdata_subaru,testdata_cfht,testdata_decam
